@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tutor de Ascenso</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="marca">
+      <span class="marca-punto"></span>
+      <span>Tutor de Ascenso</span>
+    </div>
+    <div id="estado-conexion" class="estado">Sin conectar</div>
+  </header>
+
+  <!-- Pantalla 1: pegar el enlace -->
+  <main id="pantalla-inicio" class="pantalla inicio">
+    <section class="hero">
+      <h1>Pega la clase de YouTube y empieza a conversar.</h1>
+      <p>Tu tutora de voz trabaja pregunta por pregunta, te explica el porqué de cada respuesta y comprueba que lo aprendiste antes de avanzar.</p>
+      <form id="form-url" class="form-url">
+        <input id="input-url" type="url" placeholder="https://www.youtube.com/watch?v=..." required autocomplete="off" />
+        <button type="submit" id="btn-preparar">Preparar clase</button>
+      </form>
+      <div id="progreso" class="progreso oculto">
+        <div class="barra"><div id="barra-relleno" class="barra-relleno"></div></div>
+        <div id="progreso-texto" class="progreso-texto"></div>
+      </div>
+      <div id="error-inicio" class="error oculto"></div>
+    </section>
+  </main>
+
+  <!-- Pantalla 2: sesión de voz -->
+  <main id="pantalla-sesion" class="pantalla sesion oculto">
+    <aside class="lateral">
+      <div class="curso-titulo" id="curso-titulo"></div>
+      <ol id="lista-preguntas" class="lista-preguntas"></ol>
+    </aside>
+
+    <section class="centro">
+      <article class="tarjeta" id="tarjeta-pregunta">
+        <div class="tarjeta-cabecera">
+          <span class="etiqueta" id="etiqueta-pregunta">Pregunta</span>
+          <span class="contador" id="contador-pregunta"></span>
+        </div>
+        <p class="situacion" id="situacion"></p>
+        <h2 class="enunciado" id="enunciado"></h2>
+        <ul class="alternativas" id="alternativas"></ul>
+      </article>
+
+      <div class="subtitulos" id="subtitulos" aria-live="polite">
+        <div class="burbuja tutora oculto" id="sub-tutora"><span class="quien">Tutora</span><span class="texto"></span></div>
+        <div class="burbuja tu oculto" id="sub-tu"><span class="quien">Tú</span><span class="texto"></span></div>
+      </div>
+    </section>
+
+    <footer class="controles">
+      <button id="btn-mic" class="btn-mic" title="Micrófono" aria-pressed="false">
+        <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M12 15a4 4 0 0 0 4-4V6a4 4 0 1 0-8 0v5a4 4 0 0 0 4 4Zm6-4a6 6 0 0 1-12 0H4a8 8 0 0 0 7 7.93V22h2v-3.07A8 8 0 0 0 20 11h-2Z"/></svg>
+        <span class="onda" id="onda"></span>
+      </button>
+      <div class="controles-texto">
+        <div id="estado-voz" class="estado-voz">Pulsa el micrófono para empezar</div>
+        <div class="ayuda">Habla con naturalidad. Puedes interrumpir a la tutora cuando quieras.</div>
+      </div>
+      <button id="btn-salir" class="btn-secundario">Terminar</button>
+    </footer>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

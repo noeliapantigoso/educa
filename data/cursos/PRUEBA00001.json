@@ -1,0 +1,50 @@
+{
+  "videoId": "PRUEBA00001",
+  "url": "https://www.youtube.com/watch?v=PRUEBA00001",
+  "titulo": "Sentido global del texto literario (prueba de interfaz)",
+  "tema_general": "Casos sobre interpretación del sentido global de textos literarios para el ascenso de escala magisterial.",
+  "metodo": "Ir primero a la pregunta y las alternativas; identificar si pide interpretar (inferir) el sentido global; buscar el recurso o elemento que más aporta al sentido global (voz poética en poesía, narrador en narrativa, título); descartar alternativas que piden opinión o que se centran en recursos formales.",
+  "conceptos_clave": [
+    {"nombre": "Sentido global", "explicacion": "Tema, mensaje y propósito del texto; siempre es implícito y se llega por inferencia."},
+    {"nombre": "Interpretar = inferir", "explicacion": "Cuando la pregunta pide interpretar, pide una inferencia, nunca una opinión."},
+    {"nombre": "Recursos literarios", "explicacion": "En poesía: voz poética y figuras retóricas; la voz poética aporta más al sentido global que una figura aislada."}
+  ],
+  "trucos": ["Las alternativas con 'creen' suelen ser la respuesta en acción pedagógica más adecuada.", "El título es un elemento global: contiene el tema y el mensaje."],
+  "preguntas": [
+    {
+      "numero": 1, "orden": 1, "segundo_inicio": 690, "segundo_fin": 1070, "resumen": "Recurso literario que ayuda al sentido global del poema",
+      "situacion": "Los estudiantes de cuarto grado están leyendo un poema. La docente busca que identifiquen un recurso literario que ayuda a construir interpretaciones sobre el sentido global del poema.",
+      "enunciado": "¿Cuál de las siguientes preguntas es más adecuada para ello?",
+      "alternativas": [
+        {"letra": "A", "texto": "En el poema se presenta un símil en el segundo y tercer verso. ¿Qué pueden tener en común la alegría y tener un hermano?"},
+        {"letra": "B", "texto": "La voz poética del poema es un 'nosotros'. ¿Qué cambia en el sentido del poema si la voz poética hablara sola?"},
+        {"letra": "C", "texto": "¿Qué emociones creen que pueden haber inspirado al autor del poema para decir que nos persigue una sombra?"}
+      ],
+      "respuesta_correcta": "B",
+      "explicacion": "La voz poética es el recurso literario que más aporta al sentido global; el símil es solo una figura aislada y la C pide opinión, no inferencia.",
+      "descartes": [{"letra": "A", "razon": "Se centra en una sola figura de comparación."}, {"letra": "C", "razon": "Pide una opinión (creen), no una interpretación."}],
+      "palabras_clave": ["recurso literario", "sentido global", "voz poética"],
+      "conceptos": ["Voz poética", "Interpretar = inferir"],
+      "errores_comunes": ["Confundir figura retórica con el recurso que más aporta al sentido global."],
+      "verificacion": [{"pregunta": "¿Por qué la alternativa C no sirve para el sentido global?", "respuesta_esperada": "Porque pide opinión y el sentido global se construye por inferencia."}]
+    },
+    {
+      "numero": 2, "orden": 2, "segundo_inicio": 1320, "segundo_fin": 1500, "resumen": "Acción más adecuada para interpretar un poema de manera conjunta",
+      "situacion": "La docente y los estudiantes de cuarto grado leerán poemas y relatos para comentarlos en clase. La docente busca que construyan interpretaciones sobre el poema de manera conjunta.",
+      "enunciado": "¿Cuál de las siguientes acciones es más adecuada?",
+      "alternativas": [
+        {"letra": "A", "texto": "Darles el poema sin el título para que propongan otros títulos en función del contenido; luego dialogar sobre el porqué de sus propuestas."},
+        {"letra": "B", "texto": "Preguntarles cuál es la figura retórica que se destaca en el poema y pedirles que comenten en parejas en qué verso se encuentra."},
+        {"letra": "C", "texto": "Explicarles lo que simbolizan el gusano, el pájaro y el hombre en el poema y luego hacer preguntas para verificar si comprendieron."}
+      ],
+      "respuesta_correcta": "A",
+      "explicacion": "El título es un elemento global que contiene el tema y el mensaje; proponer títulos y dialogar es retroalimentación reflexiva y conjunta.",
+      "descartes": [{"letra": "B", "razon": "Una figura retórica aislada no alcanza para lo global."}, {"letra": "C", "razon": "El docente hace la interpretación por ellos; no es reflexiva."}],
+      "palabras_clave": ["de manera conjunta", "título", "interpretaciones"],
+      "conceptos": ["Título como elemento global", "Retroalimentación reflexiva"],
+      "errores_comunes": ["Marcar la C porque 'verifica comprensión'."],
+      "verificacion": [{"pregunta": "¿Por qué el título ayuda al sentido global?", "respuesta_esperada": "Porque contiene el tema y el mensaje del poema."}]
+    }
+  ],
+  "meta": {"modelo": "manual", "creado": "2026-10-13T00:00:00Z", "tokens": {"entrada": 0, "salida": 0}}
+}

@@ -1,0 +1,24 @@
+{
+  "name": "educa-ascenso-voz",
+  "version": "0.1.0",
+  "description": "Tutor de voz con Gemini para preparación del ascenso de escala magisterial (Perú), a partir de clases en YouTube",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "curso": "node scripts/preparar_curso.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@google-cloud/firestore": "^9.3.1",
+    "@google-cloud/storage": "^8.4.0",
+    "@google/genai": "2.29.1",
+    "dotenv": "^18.0.7",
+    "express": "^4.22.3",
+    "google-auth-library": "^11.3.0",
+    "ws": "^8.22.0"
+  }
+}
